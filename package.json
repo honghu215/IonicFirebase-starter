@@ -107,5 +107,10 @@
       "ios",
       "browser"
     ]
+  },
+  "overrides": {
+    "tar": "^8.1.8",
+    "fsevents": "^1.2.13",
+    "grpc": "1.24.11"
   }
 }
